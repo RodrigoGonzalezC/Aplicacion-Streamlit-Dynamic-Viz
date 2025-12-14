@@ -1,0 +1,10 @@
+streamlit
+numpy
+folium
+streamlit-folium
+pandas
+requests
+matplotlib
+Pillow
+plotly
+beautifulsoup4
